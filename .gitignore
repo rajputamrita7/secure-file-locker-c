@@ -1,0 +1,6 @@
+*.exe
+auth.txt
+attempts.log
+locked.txt
+output.txt
+.vscode/
